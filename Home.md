@@ -47,9 +47,9 @@ Editing a configuration allows you to assign new users and remove users to an ex
 
 ### Editing Devices
 There are multiple ways to edit a device, one of the ways you can adjust your devices, one of them being to swap between configurations, updating said device in real-time.
-![Config swapping](./github-readme-images/config-swapping.gif)
+![Config swapping](https://github.com/BurstromConsulting/MEAN-Apptagen/tree/main/github-readme-imagesconfig-swapping.gif)
 or removing a device's configuration:
-![Config deleting](./github-readme-images/removing-config.gif)
+![Config deleting](https://github.com/BurstromConsulting/MEAN-Apptagen/tree/main/github-readme-imagesremoving-config.gif)
 
 The call to adjust devices in real time doesnt happen until "None" is submitted to the device as part of the update device call.
 
